@@ -1,0 +1,60 @@
+# -----------------------------
+# Python Virtual Environment
+# -----------------------------
+env310/
+env310/*
+
+# -----------------------------
+# Data Folder (images, videos, extracted frames, faces)
+# -----------------------------
+data/
+data/*
+
+# If data has subfolders like images/ videos/
+data/images/
+data/videos/
+data/frames/
+data/faces/
+
+# -----------------------------
+# Python Cache & Build Artifacts
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# -----------------------------
+# Logs & Temporary Files
+# -----------------------------
+*.log
+*.tmp
+*.out
+
+# -----------------------------
+# Jupyter Notebook checkpoints
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# IDE / Editor Files
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# OS generated files
+# -----------------------------
+.DS_Store
+Thumbs.db
